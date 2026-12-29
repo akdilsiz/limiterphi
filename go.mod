@@ -1,12 +1,12 @@
 module github.com/akdilsiz/limiterphi
 
-go 1.25.0
+go 1.26.0
 
 require (
 	github.com/fate-lovely/phi v0.0.0-20171026043140-ee6510b82038
 	github.com/stretchr/testify v1.8.3
 	github.com/ulule/limiter/v3 v3.11.2
-	github.com/valyala/fasthttp v1.74.0
+	github.com/valyala/fasthttp v1.85.0
 )
 
 require (
@@ -17,9 +17,9 @@ require (
 	github.com/google/go-querystring v1.0.0 // indirect
 	github.com/gorilla/websocket v1.4.1 // indirect
 	github.com/imkira/go-interpol v1.1.0 // indirect
-	github.com/klauspost/compress v1.20.0 // indirect
+	github.com/klauspost/compress v1.21.0 // indirect
 	github.com/kr/pretty v0.3.0 // indirect
-	github.com/molecule-man/go-brrr v1.1.1 // indirect
+	github.com/molecule-man/go-brrr v1.3.2-0.20261101111244-7f3bd1ff320b // indirect
 	github.com/moul/http2curl v1.0.0 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
